@@ -1,3 +1,3 @@
 Welcome to the zay-es wiki!
 
-Work in progress.
+[Zay Es Beginner Tutorials](Zay Es Beginner Tutorials)
