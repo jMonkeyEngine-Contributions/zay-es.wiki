@@ -8,4 +8,4 @@ The jars can be simply added with: Right click your project "Properties -> Libra
 # Tutorials
 * [Intial Setup](Initial Setup)
 * [Visualization](Visualization)
-* [Move the Ship and the Invaders](Move the Ship and the Invaders)
+* [Move it Around](Move it Around)
