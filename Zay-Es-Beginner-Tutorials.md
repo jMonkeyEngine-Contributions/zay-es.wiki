@@ -6,3 +6,4 @@ First you have to download [JME 3.1](https://github.com/jMonkeyEngine/jmonkeyeng
 The jars can be simply added with: Right click your project "Properties -> Libraries -> Add JAR/Folder". You can have them where every you want, I personally have them in a lib folder in my JME3 project.
 
 # Tutorials
+[Intial Setup](Initial Setup)
