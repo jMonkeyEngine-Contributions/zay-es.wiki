@@ -109,6 +109,8 @@ public class BulletAppState extends AbstractAppState {
         super.cleanup();
     }
 }
+```
+
 And now register that new BulletAppState to our Main
 ```java
     public Main() {
