@@ -46,8 +46,8 @@ public class Speed implements EntityComponent {
 
     private final float speed;
 
-    public Speed(float radius) {
-        this.speed = radius;
+    public Speed(float speed) {
+        this.speed = speed;
     }
 
     public float getSpeed() {
