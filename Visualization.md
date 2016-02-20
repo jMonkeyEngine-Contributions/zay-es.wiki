@@ -277,4 +277,4 @@ In the end you have to register all those new app states to Main like this
 
 That's it. Your first ES driven piece of software.
 
-[Previous](Intial Setup) | [Next](Move it Around)
+[Previous](Initial Setup) | [Next](Move it Around)
