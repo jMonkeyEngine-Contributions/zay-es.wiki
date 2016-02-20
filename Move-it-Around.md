@@ -304,3 +304,5 @@ Only this has actually changed
             e.set(new Position(location.add(xDir * tpf * 2, yDir * tpf * 0.5f, 0), rotation));
 ```
 and gives a 90 degree per second y axis rotation to all invaders. I added some logic to clamp the rotation to 360 degrees.
+
+[Previous](Visualization) | [Next](Shooter)
