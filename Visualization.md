@@ -115,7 +115,7 @@ public class GameAppState extends AbstractAppState {
 
 }
 ```
-So we only generate the ships that's all, enought to show you the first ES system.
+So we only generate the ships that's all, enought to show you the entity system in action.
 
 ## Show what you have
 And here it comes .... the first entity system to display the generated invaders. And our ship of course. Just replace your current VisualAppState with the following one.
