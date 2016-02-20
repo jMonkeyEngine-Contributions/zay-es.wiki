@@ -34,7 +34,7 @@ public class Position implements EntityComponent {
 ```
 You see the component is immutual and pure data, that helps to run systems in different threads without bodering about synchronization. We will deal with multithreading later.
 ##Who the heck am I
-Of course that we now which model we should load we need a model component as well. Looks pretty much like the position component above and is pure data.
+Of course to know which model we should load we need a model component as well. Looks pretty much like the position component above and is pure data.
 
 ```java
 package mygame;
