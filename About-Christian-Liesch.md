@@ -2,4 +2,4 @@ My Name is Christian Liesch and got into game programming out of curiosity. In r
 
 My case study is my first entity system based game I wrote polished for you. I learned a lot and want to share my findings and learned lessons with you. It's an invader like game. The case study is build up with the idea that you have a simple running game in the end, even more you can try out all the steps and get immediate feedback.
 
-[Previous](Zay E)[Next](Initial Setup)
+[Previous](Zay ES Case Studies) | [Next](Initial Setup)
