@@ -162,4 +162,4 @@ And register that in the Main class as follow.
 
 That's it, fire up your game with F6 and see. I agree there is not much about a ES so far but we are now prepared to do the first real entity system, actually we have to put some flesh on the VisualAppState and add some kind of a GameAppState.
 
-[Next](Visualization)
+[Previous](About Christian) | [Next](Visualization)
