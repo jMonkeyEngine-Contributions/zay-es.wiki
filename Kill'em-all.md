@@ -1,7 +1,7 @@
 # Boom Booom Boooooom
 Yes exactly all those bullets and not effect, not hit, no explostion, how boring is that. Let's implement a collision system and let's damage those invaders with the ships bullets. For this we need a couple of things. 
 
-In this article series I left out that the invaders as well can shoot at us, but I guess after you are through this article you should have an idea how to solve this.
+In this case study I left out that the invaders can shoot at the ship in the base.
 
 ## What is my size
 Let's introduce a simple collistion shape component where we just store a radius, this is by far good enough for the use case at hand.
