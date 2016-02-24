@@ -8,3 +8,4 @@ The jars can be simply added with: Right click your project "Properties -> Libra
 * [Visualization](Visualization)
 * [Move it Around](Move it Around)
 * [Shooter](Shooter)
+* [Kill'em all](Kill'em all)
