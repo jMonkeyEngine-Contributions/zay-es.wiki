@@ -28,7 +28,7 @@ public class CollisionShape implements EntityComponent {
 }
 ```
 ## Now handle the colliders
-Further more we need a system to handle the collision, let's start first with a simple one which do no much. We will improve this system step by step.
+Further more we need a system to handle the collision, let's start first with a simple one, we will improve this system step by step.
 ```java
 package mygame;
 
@@ -63,9 +63,9 @@ public class CollisionAppState extends AbstractAppState {
     public void update(float tpf) {
         attackingParts.applyChanges();
         defendingParts.applyChanges();
-        attackingParts.stream().forEach((damagingPart) -> {
+        attackingParts.stream().forEach((attackingPart) -> {
             defendingParts.stream().forEach((defendingPart) -> {
-                if (hasCollides(damagingPart, defendingPart)) {
+                if (hasCollides(attackingPart, defendingPart)) {
                     // TODO: more actions will follow here
                 }
             });
@@ -95,9 +95,9 @@ public class CollisionAppState extends AbstractAppState {
     }
 }
 ```
-To calculate a if I have two coliders I implemented a helper method. To detect a collision the method just calculates the distance and the threshold of the two involved radius. Pretty straight forward isn't it. 
+To calculate if we have a collision I implemented a helper method. The method just calculates the distance and the threshold of the two involved radius and compares if the distance is inside the threshold. Pretty straight forward isn't it. 
 
-Further more I have define two sets of entities which come in handy later, for the moment this sets contains both the same, so I calculate the collision between all involved enties except the ship. I'm aware that this is not very performant if you have tousands of entities to check. We will improve this a litther further down.
+Further more I have define two sets of entities which come in handy later. For the moment this sets contains both the same, so I calculate the collision between all involved enties except the ship. I'm aware that this is not very performant if you have tousands of entities to check. We will improve this a litther further down.
 
 One important thing, we now have to get every invader and every bullet a collision shape, else the collision system will never find them! In the GameAppState.class you have to replace the old code for setting the invader with the following one with the new collision shape component.
 ```java
@@ -133,7 +133,7 @@ Dont forget to add that new system to your Main.class
 Fire up your game with F6. Yeah I know there is no new behaviour visible. We have to do a little more, at least the TODO we should fill with life, but even that is not enough.
 
 ## Might the force be with you
-My idea to deal with only the interested entities was to have an attack and a defence component. The bullet only have a attack component and the invaders only have a defense component. On collision both component will be calculated against each other. If either the attack or the defense is used up that component will be deleted. Let's say our bullet do have attack of 1 and the invader do have defense of 2 on collision. After calculation the bullet do have an attack of 0 and the invader do have a defense of 1. The bullet disappears. That easy.
+My idea to deal with only the interested entities is to have an attack and a defence component. The bullet only have a attack component and the invaders only have a defense component. On collision both component will be calculated against each other. If either the attack or the defense is used up that component will be deleted. Let's say our bullet do have attack of 1 and the invader do have defense of 2 on collision. After calculation the bullet do have an attack of 0 and the invader do have a defense of 1. The bullet disappears. That easy.
 
 We need an attack component...
 ```java
@@ -183,7 +183,7 @@ public class Defense implements EntityComponent {
     }
 }
 ```
-Looks quite stright forward and holds just data of attack respective defense power.
+Looks quite straight forward and holds just the attack respective defense power.
 
 We are nearly done. We need to adjust the collistion system to be able to deal with attack and defense component and react if one or the other is used up. 
 
