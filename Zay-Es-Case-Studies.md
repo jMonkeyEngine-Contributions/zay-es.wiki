@@ -7,6 +7,6 @@ The jars can be simply added with: Right click your project "Properties -> Libra
 * [Intial Setup](Initial Setup)
 * [Visualization](Visualization)
 * [Move it Around](Move it Around)
-* [Shooter](Shooter)
+* [Smoking Barrels](Smoking Barrels)
 * [Kill'em all](Kill'em all)
 * [Finally](Finally)
