@@ -1,4 +1,3 @@
-#The boring part
 Let's start with the main part...
 
 ```java
