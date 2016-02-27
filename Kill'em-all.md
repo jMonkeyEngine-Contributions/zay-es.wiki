@@ -231,4 +231,4 @@ Finally we replace the TODO in the collision app state with the following snippe
 ```
 And we are done. We now calculate the defense and the attack against each other, if one of them is equal or below zero we remove it. Looks simple, right? It is simple.
 
-[Previous](Shooter)
+[Previous](Shooter) | [Next](Finally)
