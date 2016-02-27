@@ -1,4 +1,3 @@
-# I like to move it move it
 Yes there is no point in call _that_ a game when nothing moves on the screen. Not even our ship in the base is controlable in any way. At least we should be able to control the ship, move it left and right. I show you a way to do this by moving the mouse pointer left and right. Sounds promising, no?
 <!-- more -->
 
@@ -305,4 +304,4 @@ Only this has actually changed
 ```
 and gives a 90 degree per second y axis rotation to all invaders. I added some logic to clamp the rotation to 360 degrees.
 
-[Previous](Visualization) | [Next](Shooter)
+[Previous](Visualization) | [Next](Smoking Barrels)
