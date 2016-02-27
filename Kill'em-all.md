@@ -1,4 +1,3 @@
-# Boom Booom Boooooom
 Yes exactly all those bullets and not effect, not hit, no explostion, how boring is that. Let's implement a collision system and let's damage those invaders with the ships bullets. For this we need a couple of things. 
 
 In this case study I left out that the invaders can shoot at the ship in the base.
