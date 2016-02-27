@@ -148,13 +148,13 @@ If you start your game you will not see any new. Yes of course not, we have to a
 
 We add a die entity with the die component and the position of the ship we delete in the update method of the CollisionAppState.class
 ```java
-                    if (defendingPart.get(Defense.class).getPower() <= 0) {
-                        ed.removeEntity(defendingPart.getId());
-                        Vector3f location = defendingPart.get(Position.class).getLocation();   //<--
-                        ed.setComponents(ed.createEntity(),              // <---
-                                new Die(),                               // <---
-                                new Position(location, Vector3f.ZERO));  // <---
-                    }
+if (defendingPart.get(Defense.class).getPower() <= 0) {
+    ed.removeEntity(defendingPart.getId());
+    Vector3f location = defendingPart.get(Position.class).getLocation();   //<---
+    ed.setComponents(ed.createEntity(),              // <---
+            new Die(),                               // <---
+            new Position(location, Vector3f.ZERO));  // <---
+}
 ```
 
 If done start your game again. You happily see the explosion... but you realize that it never ends. Not exactly what we wanted. The explosion doesn't need to last for ever it is enough to last for 1 second. So let's fix this.
