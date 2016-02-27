@@ -171,4 +171,4 @@ So let's do it, add a decay of 1 seconds to this die entity
 ```
 Hit F6 and see.
 
-[Previous](Kill'em all)
+[Previous](Kill'em all) | [Home](Zay ES Case Studies)
