@@ -150,7 +150,8 @@ We add a die entity with the die component and the position of the ship we delet
 ```java
                     if (defendingPart.get(Defense.class).getPower() <= 0) {
                         ed.removeEntity(defendingPart.getId());
-                        Vector3f location = defendingPart.get(Position.class).getLocation();   // <--                        ed.setComponents(ed.createEntity(),              // <---
+                        Vector3f location = defendingPart.get(Position.class).getLocation();   //<--
+                        ed.setComponents(ed.createEntity(),              // <---
                                 new Die(),                               // <---
                                 new Position(location, Vector3f.ZERO));  // <---
                     }
