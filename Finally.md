@@ -165,10 +165,10 @@ We can add a decay component and let handle this by the decay system. That is do
 
 So let's do it, add a decay of 1 seconds to this die entity
 ```java
-                        ed.setComponents(ed.createEntity(),
-                                new Die(),
-                                new Decay(1000),   // <---
-                                new Position(location, Vector3f.ZERO));
+ed.setComponents(ed.createEntity(),
+        new Die(),
+        new Decay(1000),   // <---
+        new Position(location, Vector3f.ZERO));
 ```
 Hit F6 and see.
 
