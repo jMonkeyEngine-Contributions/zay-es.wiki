@@ -131,17 +131,17 @@ So basically we hold all currently displaying effects in a map, like we did with
 Of course you have to register that state in the Main.class like all the others.
 
 ```java
-    public Main() {
-        super(new VisualAppState(),
-                new ExplosionAppState(),   // <---
-                new DecayAppState(),
-                new ControlAppState(),
-                new InvadersAIAppState(),
-                new CollisionAppState(),
-                new BulletAppState(),
-                new GameAppState(),
-                new EntityDataState());
-    }
+public Main() {
+    super(new VisualAppState(),
+            new ExplosionAppState(),   // <---
+            new DecayAppState(),
+            new ControlAppState(),
+            new InvadersAIAppState(),
+            new CollisionAppState(),
+            new BulletAppState(),
+            new GameAppState(),
+            new EntityDataState());
+}
 ```
 
 If you start your game you will not see any new. Yes of course not, we have to add a die entity for this. And we add this die entity where we delete our destroied invaders in the collision state. There is maybe a cleaner way to do this, but this is the simplest way, so let's do it simple.
