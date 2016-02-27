@@ -1,4 +1,3 @@
-#So where exactly is this entity system then
 The first part just dealed with the setup and some rough skeletons and a meager ship on the screen, but still no entity system. Well we did setup one, but did not use so far. In this part we will really use it. Promise.
 <!-- more -->
 #We want invaders
