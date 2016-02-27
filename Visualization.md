@@ -1,5 +1,5 @@
 The first part just dealed with the setup and some rough skeletons and a meager ship on the screen, but still no entity system. Well we did setup one, but did not use so far. In this part we will really use it. Promise.
-<!-- more -->
+
 #We want invaders
 Indeed an invader game without invaders is not an invader game, so fire up again your blender and model your invader. Of course I have one for you on my [google drive](https://drive.google.com/open?id=0B1fmn3jTYNnCeVgwaU84V255Xzg) to share with you. I called it BasicInvader.
 
