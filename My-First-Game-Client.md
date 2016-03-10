@@ -239,3 +239,5 @@ public class NetworkedEntityData {
 In very short, it connects to the game server and hands us back an entity data handle we then can use. That's it basically. The System.out.println I added are not really necessary but adds some convenience.
 
 So that's it basically. Start both the server and client in the SDK just right click it and choose "Run File".
+
+[Previous](My First Game Server) | [Home](Zay ES Case Studies)
