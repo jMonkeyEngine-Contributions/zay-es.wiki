@@ -220,4 +220,4 @@ public class SimpleGameLogic {
 
 I think it is clear what this does I guess. Ok then. You can fire up your very first game server hit F6 in the SDK or do it in your gradle project in the command line.
 
-Not much to see actually. We need a client to see something, I will write a followup to this article, so stay tuned.
+Not much to see actually.
