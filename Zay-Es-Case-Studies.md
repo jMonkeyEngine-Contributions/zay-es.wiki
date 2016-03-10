@@ -10,3 +10,7 @@ The jars can be simply added with: Right click your project "Properties -> Libra
 * [Smoking Barrels](Smoking Barrels)
 * [Kill'em all](Kill'em all)
 * [Finally](Finally)
+
+# Simple Game Server
+* [About](About Christian Liesch)
+* [First Steps](First Steps)
