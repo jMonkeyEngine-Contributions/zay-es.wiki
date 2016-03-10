@@ -13,4 +13,4 @@ The jars can be simply added with: Right click your project "Properties -> Libra
 
 # Simple Game Server
 * [About](About Christian Liesch)
-* [First Steps](First Steps)
+* [My First Game Server](My First Game Server)
