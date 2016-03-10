@@ -4,7 +4,7 @@ So ok then let's begin.
 <!-- more -->
 
 # Reuse it
-Ok then let's take the visual state from the [invaders example](Initial Setup) and add it, as well the [basic invader model](https://drive.google.com/open?id=0B1fmn3jTYNnCeVgwaU84V255Xzg). Place the model into the assets Models folder like usual. For convenience reason I added the visual system to this blog post as well, so you just can copy paste it.
+Ok then let's take the visual state from the [invaders example](Initial Setup) and add it, as well the [basic invader model](https://drive.google.com/open?id=0B1fmn3jTYNnCeVgwaU84V255Xzg). Place the model into the assets Models folder like usual. For convenience reason I added the visual system here as well, so you just can copy paste it.
 
 ```java
 package gameserver;
