@@ -79,7 +79,7 @@ We update the game logic and send the update to the clients 10 times per second.
 Why you may ask, do the game logic run at different and faster rate as the updates we send, why not both with a lower update rate then. The answer is your game logic may update often so that physics is accurate and AI is self-responsive and so on. Not all updates are neccessarily entity updates as this may be to slow and clumbsy for various aspects of your game, but this is not part of this article though.
 
 # Same old story
-So we need a simply postion and model component. I take the same as I took in the invaders game like example, see my [Entity System Component arcticle series](http://fprintf.logdown.com/posts/498657-entity-component-system-part-1).
+So we need a simply postion and model component. I take the same as I took in the [invaders example](Initial Setup).
 
 ```java
 package gameserver;
