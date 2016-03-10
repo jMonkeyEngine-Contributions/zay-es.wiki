@@ -222,4 +222,4 @@ I think it is clear what this does I guess. Ok then. You can fire up your very f
 
 Not much to see actually.
 
-[Home](Zay ES Case Studies)|[Next](Game Client)
+[Home](Zay ES Case Studies) | [Next](Game Client)
