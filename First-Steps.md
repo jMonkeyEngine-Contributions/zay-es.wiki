@@ -221,3 +221,5 @@ public class SimpleGameLogic {
 I think it is clear what this does I guess. Ok then. You can fire up your very first game server hit F6 in the SDK or do it in your gradle project in the command line.
 
 Not much to see actually.
+
+[Home](Zay ES Case Studies)|[Next](Game Client)
