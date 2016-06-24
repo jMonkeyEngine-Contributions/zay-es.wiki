@@ -253,8 +253,7 @@ Ok befor we can remove something it should be added some time befor of course. A
 ```java
     private void addModels(Set<Entity> entities) {
         for (Entity e : entities) {
-            Spatial s = models.get(e.getId());
-            s = createVisual(e);
+            Spatial s = createVisual(e);
             models.put(e.getId(), s);
             updateModelSpatial(e, s);
             this.app.getRootNode().attachChild(s);
