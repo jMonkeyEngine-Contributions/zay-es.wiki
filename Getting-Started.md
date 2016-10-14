@@ -1,5 +1,5 @@
 # Getting the Library
-Either download the latest core (and/or network) release from here: [https://github.com/jMonkeyEngine-Contributions/zay-es/releases](Releases)
+Either download the latest core (and/or network) release from here: [Releases](https://github.com/jMonkeyEngine-Contributions/zay-es/releases)
 
 Or configure your build tool to pull them automatically (gradle/maven/etc.).  The Zay-ES jars are available in the jcenter public repository.
 
