@@ -11,6 +11,13 @@ dependencies {
 }
 ```
 
+# Required Dependencies
+
+If you are not using a modern build tool that automatically resolves dependencies then you will also need to
+download some additional jars:
+* [Guava](https://github.com/google/guava) version 12 or later
+* [slf4j](http://www.slf4j.org/download.html) version 1.7.5 or later, plus an adapter for your preferred logging framework. (At minimum, you will need the API jar, something like:  **slf4j-api-1.7.5.jar**)
+
 # Create the main EntityData object
 EntityData is the main class that will hold all of the components.  To instantiate a basic 'in memory' version is as easy as:
 ```Java
