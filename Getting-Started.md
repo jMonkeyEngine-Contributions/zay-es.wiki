@@ -11,7 +11,7 @@ dependencies {
 }
 ```
 
-# Required Dependencies
+## Required Dependencies
 
 If you are not using a modern build tool that automatically resolves dependencies then you will also need to
 download some additional jars:
