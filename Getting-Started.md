@@ -63,5 +63,6 @@ A more efficient polling loop where code is run only when entities change:
 ```
 
 For further reading see:
-[Documentation]
-[http://jmonkeyengine-contributions.github.io/zay-es/javadoc/zay-es/](Javadoc)
+[Documentation](Documentation)
+[Core API Javadoc](http://jmonkeyengine-contributions.github.io/zay-es/javadoc/zay-es/)
+[Network API Javadoc](http://jmonkeyengine-contributions.github.io/zay-es/javadoc/Zay-ES-Net/)
