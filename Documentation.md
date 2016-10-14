@@ -1,6 +1,12 @@
 # Documentation
 Coming soon.
 
+# Rules of Thumb
+Wrapping ones head around the concepts of an Entity-Component-System can be difficult.  The experience of years of Object Oriented Programming can make it difficult to think in a new mode.  Following are some general rules that one should consider in your own ECS application design:
+* Components are data only.
+* Two systems should not be producing the same component type for the same entities.
+* more to come
+
 # API Javadoc
 
 It's always worth becoming familiar with the project javadocs and keeping these links handy:
