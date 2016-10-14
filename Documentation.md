@@ -1,3 +1,10 @@
+<!-- TOC:start -->
+* [Documentation](Documentation#documentation)
+* [Rules of Thumb](Documentation#rules-of-thumb)
+* [API Javadoc](Documentation#api-javadoc)
+
+<!-- TOC:end -->
+
 # Documentation
 Coming soon.
 
