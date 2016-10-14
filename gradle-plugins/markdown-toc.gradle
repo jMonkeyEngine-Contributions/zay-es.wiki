@@ -1,0 +1,126 @@
+
+/**
+ *
+ */
+
+
+// Trying to work around a small defficiency in plug-in class
+// resolution.
+project.ext.set('MarkdownToc', MarkdownToc.class)
+
+task toc(type: MarkdownToc) {
+    source file('.')
+    include '*.md'    
+    destFile new File("_Sidebar-Table-of-Contents.md")
+    index new File("toc.index");
+    
+    include index.toString() 
+    exclude destFile.toString() 
+}
+
+
+class MarkdownToc extends SourceTask {
+
+    @OutputFile 
+    File destFile
+
+    File index
+
+    /**
+     *  Generates a destFile that is a markdown TOC based on
+     *  the files mentioned in the index.  A SourceTask is used that
+     *  selects the *.md files only so this task will be smart about
+     *  when it needs to run.
+     */
+    @TaskAction
+    def generate() {
+        println "Generating:" + destFile + "  from:" + index;
+
+        def toc = []
+
+        index.eachLine { toIndex ->
+            if( toIndex.isEmpty() ) {
+                return;
+            }
+            // Allow directly included lines in the TOC if they
+            // are prefixed with /
+            if( toIndex.startsWith('/') ) {
+                toc.add(toIndex.substring(1));
+                return;
+            }
+            def (file, depth) = toIndex.tokenize(':')
+            
+            def indexDepth = 3;
+            if( depth != null && depth.isNumber() ) {
+                indexDepth = depth.toInteger();
+            }
+            
+            def result = processFile(file, indexDepth);
+            toc.addAll(result)
+        }
+
+        // Write the file
+        destFile.write('<!-- generated:' + new Date() + ' -->\n');
+        toc.each {
+            destFile << it + '\n'
+        }
+    }
+    
+    String toEntry( int level, String name, String link ) {        
+        def result = '* [' + name + '](' + link + ')'
+        return "".padLeft(level * 4, ' ') + result; 
+    }
+
+    List processFile( String file, int depth ) {
+        if( depth == 0 ) {
+            return [toEntry(0, file.replaceAll("-", " "), file)]
+        }
+        
+        int lastDepth = 0;
+        boolean includeTOC = false;
+        
+        def results = []
+        def fullResults = []
+        new File(file + ".md").eachLine {
+        
+            if( it.indexOf('<!-- TOC:start -->') >= 0 ) {
+                includeTOC = true;
+            }
+            if( !it.startsWith('#') ) {
+                return;
+            }
+            def parts = (it =~ /(#+)\s+(.*)/)[0]
+            def stripped = parts[2].replaceAll("\\W+", "-").toLowerCase();
+            int level = parts[1].length();
+            if( level > lastDepth + 1 ) {
+                level = lastDepth + 1;
+            }
+            lastDepth = level;
+            stripped = stripped.replaceAll("-+\$", ""); 
+            //println "line:" + it + "  parts:" + parts + "  stripped:" + stripped
+            //println "Entry:" + stripped + " level:" + level
+    
+            if( level <= depth ) {            
+                results += toEntry(level - 1, parts[2], file + '#' + stripped)
+            }
+            fullResults += toEntry(level - 1, parts[2], file + '#' + stripped)  
+        }
+ 
+        if( includeTOC ) {
+            def contents = new File(file + ".md").text;                 
+            def pageTOC = '<!-- TOC:start -->\n';
+            fullResults.each {
+                pageTOC += it + '\n';
+            }
+            pageTOC += '\n<!-- TOC:end -->';            
+            def newContents = contents.replaceAll('(?s)<!-- TOC:start -->.*<!-- TOC:end -->', pageTOC);
+            
+            if( newContents != contents ) {
+                println "Writing new TOC'ed version of:" + file
+                new File(file + ".md").write newContents;
+            }                       
+        }
+        
+        return results
+    }
+}
