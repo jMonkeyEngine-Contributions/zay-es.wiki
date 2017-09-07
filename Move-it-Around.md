@@ -104,7 +104,8 @@ Register the controler system to the Main.class
 
 And do now my ship move? Really? Really, with the help of the visual state app we hacked in the last blog article. Cool isn't it? I can move that ship without touching a single line in any other state we have so far, just add this system.
 But of course if we will have new systems which needs different components on the ship, invaders, what so ever, we have to touch code to inject those components. Resist to solve that in an object oriented way or you will end up pretty soon in a mess you can hardly wade out of. Entity system is **not** object oriented it is data driven, don't mix. At least don't mix on the same abstraction level.
-#Flyin' invaders
+
+# Flyin' invaders
 The ship moves now controlled by our mouse movement but the invaders still are completly motionless. To make the invaders move I will add some sort of a very very simple AI state.
 ```java
 package mygame;
