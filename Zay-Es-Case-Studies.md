@@ -14,11 +14,11 @@ want, I personally have them in a lib folder in my JME3 project.
 [About](About Christian Liesch) author of these case studies.
 
 ## Invaders
-* [Intial Setup](Initial Setup)
+* [Intial Setup](Initial-Setup)
 * [Visualization](Visualization)
-* [Move it Around](Move it Around)
-* [Smoking Barrels](Smoking Barrels)
-* [Kill'em all](Kill'em all)
+* [Move it Around](Move-it-Around)
+* [Smoking Barrels](Smoking-Barrels)
+* [Kill'em all](Kill'em-all)
 * [Finally](Finally)
 
 ## Simple Game Server
