@@ -1,7 +1,7 @@
 Now we can control our ship and even the invaders move around, but nobody shoots. Let's change that in our example game. We want to shoot those invaders. There is quite a couple of things involved by that. We need a bullet blender model first. To spare you some time you can have mine from my [google drive](https://drive.google.com/file/d/0B1fmn3jTYNnCUy0tOGQwaTRGcGc/view?usp=sharing) as usual. Place this beside the ship and the invaders models. Don't forget to convert it to j3o by right clicking the blend file.
 <!-- more -->
 
-##Let's fire then
+## Let's fire then
 First add the model name to the model component Model.class
 ```java
     public final static String Bullet = "Bullet";
@@ -34,7 +34,8 @@ We add first a mapping for the shooting to the space bar and the left mouse poin
     };
 ```
 I think the purpose of this action listener is cleaer: It sets a bullet 3.5 units above our ship. Hit F6 and see what happens if you fire your bullets. Yes they are all motionless and freezed on the screen.
-#Move move move
+
+# Move move move
 What do we need to make those bullest move upwards? We need at least a speed component. This speed comonent gives the bullet as well a direction.
 ```java
 package mygame;
@@ -121,7 +122,8 @@ And now register that new BulletAppState to our Main
                 new EntityDataState());
 ```
 But what happens with those bullets? The do never disappear from the game if they do not hit anything. And at the moment they are not programmed to hit anything. So what shall we do with them? We could have some guards in the bullet app state. If you are new to this entity system then I guess you would do this in the BulletAppState. But there is a much more elegant way to handle that. It is time for the second *desgin pattern* in entity system programming. The decay system. This decay system can be used for all kind of garbage we want to remove from entity system and with that from the visual area as well. The decay system can be used not only for the bullets but for many other things, it is like magic, just need a decay component to mark something as a decay and the decay system will take care of it. this is my favorit design pattern.
-##Get ride of it
+
+## Get ride of it
 So what do we need to get ride of those bullets we fired at the invaders. We need a decay component
 ```java
 package mygame;
