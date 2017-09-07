@@ -5,7 +5,7 @@ Indeed an invader game without invaders is not an invader game, so fire up again
 
 And now my friend we will use the entity system to hold the data of a bunch of invaders and a star ship on the base. What do we need to specify the ship and the invaders to appear on the screen? We need a position and a model to be able to print it on the screen. Ok normaly you would now start with some kind of game object and inherit from that your ship and your invader and so on and so on. Maybe you would abuse the JME Spatial to even hold some game logic on it and start pretty soon a messy spagetti like architecture. At least this happens to me. So it is a very good idea to separate logic from visualisation. With an entity system you do this in it's extrem. With the entity system we can extend our ship at any time with what ever component we think we need _without_ touching much of the existing code, mostly none at all. Even the data and the methods are separated which is completly agains object oriented programming and if you deep in object oriented programming this approach may or may not confuse you. But be patient with me and with your self.
 
-##What's my position
+## What's my position
 Our ship but as well our invaders need a position and that is done with a position component.
 
 ```java
@@ -34,7 +34,7 @@ public class Position implements EntityComponent {
 ```
 You see the component is immutual and pure data, that helps to run systems in different threads without bodering about synchronization. We will deal with multithreading later.
 
-##Who the heck am I
+## Who the heck am I
 Of course to know which model we should load we need a model component as well. Looks pretty much like the position component above and is pure data.
 
 ```java
@@ -63,7 +63,7 @@ public class Model implements EntityComponent {
 ```
 To avoid typos I introduced some static strings for space ship and basic invader ships. Now how does this come into play?
 
-##Generate entites
+## Generate entites
 Finally we will use the entity system to store the data of the invaders and the ship currently no graphical representation.
 Entities are just ids nothing more. You have to add components to this entity to give it a meaning. And then you query entities with specific components, in our case Position and Model. It's like a database.
 So what we need now is a GameAppState where we build up our levels, do the transitions from start to play, from play to dead and from dead to reborn and all that kind of stuff. But let's keep it stupid simple for the first and flesh it out later.
