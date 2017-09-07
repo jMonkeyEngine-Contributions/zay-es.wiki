@@ -174,4 +174,4 @@ Hit F6 and see.
 
 The source code for this case study can be found [here](https://github.com/ia97lies/StarWar).
 
-[Previous](Kill'em all) | [Home](Zay ES Case Studies)
+[Previous](Kill'em-all) | [Home](Zay-ES-Case-Studies)
