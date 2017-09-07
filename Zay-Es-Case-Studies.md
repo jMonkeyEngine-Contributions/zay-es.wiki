@@ -22,5 +22,5 @@ want, I personally have them in a lib folder in my JME3 project.
 * [Finally](Finally)
 
 ## Simple Game Server
-* [My First Game Server](My First Game Server)
-* [My First Game Client](My First Game Client)
+* [My First Game Server](My-First-Game-Server)
+* [My First Game Client](My-First-Game-Client)
