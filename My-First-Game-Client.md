@@ -1,10 +1,10 @@
-The first part of this serie was about the game server itself. It was not much... but hey now we proceed and write our first simple client! For the client we reuse the VisualAppState from the [invaders example](Initial Setup) we wrote in the previous article series about entity system. That spares us a lot of work. And kind a proofe that the VisualAppState is something like a design pattern in ES. We can as well reuse the old EntityDataState.
+The first part of this serie was about the game server itself. It was not much... but hey now we proceed and write our first simple client! For the client we reuse the VisualAppState from the [invaders example](Initial-Setup) we wrote in the previous article series about entity system. That spares us a lot of work. And kind a proofe that the VisualAppState is something like a design pattern in ES. We can as well reuse the old EntityDataState.
 
 So ok then let's begin.
 <!-- more -->
 
 # Reuse it
-Ok then let's take the visual state from the [invaders example](Initial Setup) and add it, as well the [basic invader model](https://drive.google.com/open?id=0B1fmn3jTYNnCeVgwaU84V255Xzg). Place the model into the assets Models folder like usual. For convenience reason I added the visual system here as well, so you just can copy paste it.
+Ok then let's take the visual state from the [invaders example](Initial-Setup) and add it, as well the [basic invader model](https://drive.google.com/open?id=0B1fmn3jTYNnCeVgwaU84V255Xzg). Place the model into the assets Models folder like usual. For convenience reason I added the visual system here as well, so you just can copy paste it.
 
 ```java
 package gameserver;
@@ -240,4 +240,4 @@ In very short, it connects to the game server and hands us back an entity data h
 
 So that's it basically. Start both the server and client in the SDK just right click it and choose "Run File".
 
-[Previous](My First Game Server) | [Home](Zay ES Case Studies)
+[Previous](My-First-Game-Server) | [Home](Zay-ES-Case-Studies)
