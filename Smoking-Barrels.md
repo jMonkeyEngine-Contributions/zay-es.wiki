@@ -205,4 +205,4 @@ public class DecayAppState extends AbstractAppState {
 You see we are only interested in all entities which do have a decay system, no matter if it is a ship, a bullet or something else you could think of. If we want to get ride of something, we just have to add a decay component to that entity and we are done, the rest is handled by this amazing decay system, which is very small and easy to understand.
 I like this cleanness which can be found in many places in entity system driven code.
 
-[Previous](Move it Around) | [Next](Kill'em all)
+[Previous](Move-it-Around) | [Next](Kill'em-all)
