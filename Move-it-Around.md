@@ -304,4 +304,4 @@ Only this has actually changed
 ```
 and gives a 90 degree per second y axis rotation to all invaders. I added some logic to clamp the rotation to 360 degrees.
 
-[Previous](Visualization) | [Next](Smoking Barrels)
+[Previous](Visualization) | [Next](Smoking-Barrels)
