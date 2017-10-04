@@ -128,7 +128,7 @@ public class ExplosionAppState extends AbstractAppState {
     }
 }
 ```
-So basically we hold all currently displaying effects in a map, like we did with the spatials in the visual state. This is kind a desing pattern you see often in entity systems. The updateEffects method is not really used in this example, but I leave it for the sake of completeness. The explanation for the createExplosion can be found in jME [Hello Effects](http://wiki.jmonkeyengine.org/doku.php/jme3:beginner:hello_effects) in the [beginners section](http://wiki.jmonkeyengine.org/doku.php/jme3#tutorials_for_beginners). 
+So basically we hold all currently displaying effects in a map, like we did with the spatials in the visual state. This is kind a desing pattern you see often in entity systems. The updateEffects method is not really used in this example, but I leave it for the sake of completeness. The explanation for the createExplosion can be found in jME [Hello Effects](https://jmonkeyengine.github.io/wiki/jme3/beginner/hello_effects.html) in the [beginners section](https://jmonkeyengine.github.io/wiki/jme3.html#tutorials-for-beginners). 
 Of course you have to register that state in the Main.class like all the others.
 
 ```java
