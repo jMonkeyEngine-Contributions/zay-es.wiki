@@ -91,6 +91,7 @@ public class ExplosionAppState extends AbstractAppState {
             models.put(e.getId(), emitter);
             updateEffects(e, emitter);
             this.app.getRootNode().attachChild(emitter);
+            this.sound.playInstance();
         }
     }
 
