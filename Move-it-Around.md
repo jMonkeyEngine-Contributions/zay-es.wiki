@@ -1,7 +1,7 @@
 Yes there is no point in call _that_ a game when nothing moves on the screen. Not even our ship in the base is controlable in any way. At least we should be able to control the ship, move it left and right. I show you a way to do this by moving the mouse pointer left and right. Sounds promising, no?
 <!-- more -->
 
-Ok here it comes a minimalistic approach, further details for those action listerners can be found [here](http://wiki.jmonkeyengine.org/doku.php/jme3:beginner:hello_input_system).
+Ok here it comes a minimalistic approach, further details for those action listerners can be found [here](https://jmonkeyengine.github.io/wiki/jme3/beginner/hello_input_system.html).
 ```java
 package mygame;
 
